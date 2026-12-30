@@ -64,6 +64,6 @@ def del_product(id: int , response : Response):
         content={"message": "Successfully deleted!"}
     )
 #Get all products endpoint
-@app.get("/products", status_code=200, response_model=list[ProductOut])
+@app.get("/menu", status_code=200, response_model=list[ProductOut])
 def get_all():
     return list(products.values())
